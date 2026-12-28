@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinh Viet Dung Portfolio</title>
+  <link rel="icon" type="image/webp" href="photo/icon.webp">
+
+  <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>Dinh Viet Dung</h1>
+        <div class="header-controls" style="display: flex; gap: 0.5rem;">
+          <button id="lang-toggle" class="theme-btn">🇩🇪 DE</button>
+          <button id="theme-toggle" class="theme-btn">☀️ Light</button>
+        </div>
+              
+      </div>
+
+      <div class="about-section">
+        <img src="photo/profile.jpeg" alt="Profile Photo" class="profile-pic">
+        <p class="about" data-i18n="about">Computational Linguist (B.A.) with a strong Computer Science background, 
+          specializing in Python, Machine Learning, and automated data processing. 
+          Experienced in building scalable text-analysis pipelines (Hugging Face, scikit-learn) and ensuring quality assurance for complex datasets.
+
+        </p>
+      </div>
+
+      <div class="link">
+        <a href="https://github.com/shockorjoke">Github</a>
+        <a href="https://www.linkedin.com/in/viet-dung-dinh/">Linkedin</a>
+        <a href="mailto:vietdung11997@yahoo.com">Email</a>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- line up slice horizontal-->
+      <section class="projects-section">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="projectsTitle">Projects</h2>
+          <div class="scroll-controls">
+            <input 
+              type="search" 
+              id="project-search" 
+              class="search-input" 
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="Search projects..." 
+              aria-label="Search projects"
+            >
+            <span id="project-counter" class="project-counter">1 / 3</span>
+            <button id="prev-btn" class="scroll-btn" aria-label="Previous">&lt;</button>
+            <button id="next-btn" class="scroll-btn" aria-label="Next">&gt;</button>
+          </div>
+        </div>
+
+        <div class="projects-carousel" id="projects-carousel">
+
+          <div class="card_project">
+            <div class = "cardbody">
+            <h2><a href="https://github.com/shockorjoke/cm_annotation" target="_blank" rel="noopener" class="project-link">cnn_annotation</a></h2>
+            <p class="sumProject" data-i18n="proj1Desc"> A computational linguistics tool developed for my Bachelor's thesis at Heinrich-Heine-Universität Düsseldorf. 
+              It evaluates syntactic treebank structures, generates synthetic errors for benchmarking, and ranks constituent labels to automatically 
+              detect and filter annotation inconsistencies.
+            </p>
+            <button type="button" class="read-more-btn">More ↓</button>
+            </div>
+
+            <div class="card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Linguistics</span>
+                <span class="tag">Research</span>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="card_project">
+            <div class = "cardbody">
+              <h2><a href="https://github.com/shockorjoke/getTopic" target="_blank" rel="noopener" class="project-link">getTopic</a></h2>
+              <p class="sumProject" data-i18n="proj2Desc">A foundational NLP tool that identifies and clusters core topics across multiple unstructured text paragraphs. 
+                Designed as a transparent, interpretable baseline approach to text grouping prior to using advanced models like LDA, LSA, or BERT.
+              </p>
+              <button type="button" class="read-more-btn">More ↓</button>
+            </div>
+            
+              <div class="card-footer">
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">scikit-learn</span>
+                  <span class="tag">ML</span>
+                  <span class="tag">NLP</span>
+                </div>
+            </div>
+          </div>
+
+          <div class="card_project">
+            <div class = "cardbody">
+              <h2><a href="https://github.com/shockorjoke/noun_classification" target="_blank" rel="noopener" class="project-link">noun_classification</a></h2>
+              <p class="sumProject" data-i18n="proj3Desc">A collaborative NLP research pipeline that extracts direct object target nouns from the BookCorpus dataset, 
+                deduplicates sentences, and classifies syntactic (verb, noun) and (adjective, noun) pairs using a transformer model to prepare structured copredication data.
+              </p>
+              <button type="button" class="read-more-btn">More ↓</button>
+            </div>
+            
+            <div class = "card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Hugging Face</span>
+                <span class="tag">xlm-roberta</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Classification</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!--Project section, style should list of div -->
+      <section class="timeline-section">
+        <h2 class="section-title" data-i18n="expTitle">Experience & Education</h2>
+      
+        <div class="timeline-list">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3 data-i18n="exp1Title">Production & Facility Service Associate</h3>
+              <span class="timeline-date">2024 – 2026</span>
+            </div>
+            <div class="timeline-place">Hamburg</div>
+            <p data-i18n="exp1Desc">Performed packaging and quantity control for automotive parts, alongside facility hygiene, food service, and supply management.
+            </p>
+          </div>
+      
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3 data-i18n="exp2Title">Student Research & Teaching Assistant</h3>
+              <span class="timeline-date">2020 – 2024</span>
+            </div>
+            <div class="timeline-place">Heinrich-Heine-Universität, Düsseldorf</div>
+            <p data-i18n="exp2Desc">Developed Python scripts to automate exam grading, performed quality assurance on teaching materials, and led student tutorials.</p>
+          </div>
+      
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3 data-i18n="exp3Title">Event Team Lead</h3>
+              <span class="timeline-date">2019 – 2024</span>
+            </div>
+            <div class="timeline-place">RheinGedeck GmbH, Düsseldorf</div>
+            <p data-i18n="exp3Desc">Led and onboarded event teams (8 to 100+ staff) while overseeing operational workflows and acting as the main link between clients and staff.</p>
+          </div>
+      
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3 data-i18n="edu1Title">Bachelor in Computational Linguistics (B.A.)</h3>
+              <span class="timeline-date">2019 – 2022</span>
+            </div>
+            <div class="timeline-place">Heinrich-Heine-Universität, Düsseldorf</div>
+            <p data-i18n="edu1Desc">Focused on Deep Learning in NLP, Machine Learning, and Data Structures; wrote a thesis on Python-based automated error detection in syntactic treebanks</p>
+          </div>
+        </div>
+      </section>
+
+      <footer data-i18n="footer">© 2026 Dinh Viet Dung • Hosted on GitHub Pages</footer>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="script/script.js"></script>
+</body>
+
+</html>
